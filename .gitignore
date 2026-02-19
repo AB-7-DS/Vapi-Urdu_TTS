@@ -1,0 +1,7 @@
+.env
+gulf-desert-safari-8e2f318e055a.json
+chirp/
+__pycache__/
+*.pyc
+*.pcm
+*.mp3
